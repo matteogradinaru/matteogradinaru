@@ -1,6 +1,6 @@
 ## Hey there, I'm Matteo 👋
 
-A 20 year old CS student specializing in Infrastructure. I focus on **Networking, Wireless Communication and Software Development**
+A computer science student specializing in infrastructure. I focus on **Networking, Wireless Communication and Server Management**
 
 #### 🏅 My skills:
 
