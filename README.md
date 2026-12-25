@@ -77,4 +77,4 @@ A computer science student specializing in infrastructure. I focus on **Networki
 #### ⭐ Some projects that I'm working on:
 
 - [Personal Portfolio](https://gradinaru.net/)
-- [HealTest - Network Chaos Platform (Alpha)](https://healtest.dev/)
+- [HealTest - Network Chaos Platform](https://healtest.dev/)
